@@ -66,9 +66,47 @@
     <h2>Study Subjects</h2>
 
     <section class="subject">
-      <h3>1. Agronomy</h3>
-      <p>Concepts, important topics and practice questions.</p>
-      <button onclick="alert('Agronomy section coming soon!')">Open Subject</button>
+    <h3>1. Agronomy</h3>
+    <p>Concepts, important topics and practice questions.</p>
+
+    <button onclick="document.getElementById('agronomy-content').hidden = !document.getElementById('agronomy-content').hidden">
+        Open Agronomy Study Material
+    </button>
+
+    <div id="agronomy-content" hidden>
+        <h3>Agronomy Study Topics</h3>
+
+        <h4>1. Introduction to Agronomy</h4>
+        <p>Agronomy deals with the principles and practices of crop production and soil management.</p>
+
+        <h4>2. Tillage</h4>
+        <p>Tillage is the mechanical manipulation of soil to create suitable conditions for seed germination and crop growth.</p>
+
+        <h4>3. Seeds and Sowing</h4>
+        <p>Important areas include seed rate, seed treatment, sowing methods, spacing and depth of sowing.</p>
+
+        <h4>4. Nutrient Management</h4>
+        <p>Study essential plant nutrients, manures, fertilizers and integrated nutrient management.</p>
+
+        <h4>5. Irrigation and Water Management</h4>
+        <p>Study irrigation methods, critical stages of irrigation and water-use efficiency.</p>
+
+        <h4>6. Weed Management</h4>
+        <p>Study weed classification, crop-weed competition and weed-control methods.</p>
+
+        <h3>Practice MCQ</h3>
+        <p><strong>Q1. What is the main objective of tillage?</strong></p>
+
+        <details>
+            <summary>Show options and answer</summary>
+            <p>A. To create a suitable soil condition for crop growth</p>
+            <p>B. To increase soil salinity</p>
+            <p>C. To prevent seed germination</p>
+            <p>D. To reduce soil aeration</p>
+            <p><strong>Correct answer: A</strong></p>
+            <p>Explanation: Tillage helps prepare the soil for sowing and crop establishment.</p>
+        </details>
+    </div>
     </section>
 
     <section class="subject">
